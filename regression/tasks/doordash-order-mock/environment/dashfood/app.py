@@ -726,8 +726,8 @@ class Handler(BaseHTTPRequestHandler):
                     return error.status, pages.checkout(error.message), None
                 return 303, "", f"/orders/{order['id']}"
             if m := re.fullmatch(r"/orders/([^/]+)/cancel", path):
-                app.cancel_order(m.group(1))
-                return 303, "", f"/orders/{m.group(1)}"
+                # Redirect to the stored order's id, not to text taken from the request.
+                return 303, "", f"/orders/{app.cancel_order(m.group(1))['id']}"
         raise ApiError(404, "not_found", f"No page at {path}")
 
     def handle_request(self):

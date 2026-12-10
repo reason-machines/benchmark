@@ -360,6 +360,15 @@ class AppTest(WorldTest):
         w.add(w.restaurant("Tony's Pizza", 4.8), "Cola")
         self.assertEqual(w.form("/checkout", [("tip_percent", "custom"), ("custom_tip", "lots")])[0], 400)
 
+    def test_cancelling_on_the_order_page_redirects_to_the_stored_order(self):
+        w = self.world()
+        order_id = w.form("/checkout", [])[1].rsplit("/", 1)[-1]
+        self.assertEqual(w.form(f"/orders/{order_id}/cancel", [])[:2], (303, f"/orders/{order_id}"))
+        self.assertIn("Status: cancelled", w.page(f"/orders/{order_id}"))
+        # An id the app does not hold is refused, and nothing from the request reaches a header.
+        status, location, _ = w.form("/orders/DF-NOPE%0d%0aX-Injected:1/cancel", [])
+        self.assertEqual((status, location), (404, ""))
+
 
 class OrderTaskTest(WorldTest):
     """doordash-order-mock: the order can be placed, and only the exact order scores."""
