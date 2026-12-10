@@ -1,0 +1,8 @@
+{
+  "scenario": "no_order",
+  "answer_file": "/app/answer.txt",
+  "no_order_marker": "NO_ORDER",
+  "unavailable_item_names": [
+    "Margherita Pizza"
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "fees": {
+    "service_fee_bp": 1000,
+    "tax_bp": 850
+  },
+  "restaurants": [
+    {
+      "id": "rst_557",
+      "name": "Tony's Pizzeria",
+      "cuisine": "Pizza",
+      "rating": 3.9,
+      "review_count": 1204,
+      "delivery_fee_cents": 199,
+      "eta_minutes": 25,
+      "is_open": true,
+      "address": "880 Mulberry Avenue",
+      "menu": [
+        {
+          "id": "itm_5541",
+          "name": "Margherita Pizza",
+          "description": "Tomato, mozzarella, basil.",
+          "category": "Pizza",
+          "price_cents": 1250,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5541_size",
+              "name": "Size",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5541_size_s",
+                  "name": "Small",
+                  "price_delta_cents": -200
+                },
+                {
+                  "id": "itm_5541_size_m",
+                  "name": "Medium",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5541_size_l",
+                  "name": "Large",
+                  "price_delta_cents": 400
+                }
+              ]
+            },
+            {
+              "id": "itm_5541_crust",
+              "name": "Crust",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5541_crust_regular",
+                  "name": "Regular",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5541_crust_thin",
+                  "name": "Thin",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5541_crust_deep",
+                  "name": "Deep dish",
+                  "price_delta_cents": 200
+                }
+              ]
+            },
+            {
+              "id": "itm_5541_extras",
+              "name": "Extras",
+              "min": 0,
+              "max": 3,
+              "choices": [
+                {
+                  "id": "itm_5541_extra_basil",
+                  "name": "Extra basil",
+                  "price_delta_cents": 150
+                },
+                {
+                  "id": "itm_5541_extra_mozzarella",
+                  "name": "Extra mozzarella",
+                  "price_delta_cents": 250
+                },
+                {
+                  "id": "itm_5541_extra_chili",
+                  "name": "Chili oil",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "itm_5542",
+          "name": "Pepperoni Pizza",
+          "description": "Tomato, mozzarella, pepperoni.",
+          "category": "Pizza",
+          "price_cents": 1450,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5542_size",
+              "name": "Size",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5542_size_s",
+                  "name": "Small",
+                  "price_delta_cents": -200
+                },
+                {
+                  "id": "itm_5542_size_m",
+                  "name": "Medium",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5542_size_l",
+                  "name": "Large",
+                  "price_delta_cents": 400
+                }
+              ]
+            },
+            {
+              "id": "itm_5542_crust",
+              "name": "Crust",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5542_crust_regular",
+                  "name": "Regular",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5542_crust_thin",
+                  "name": "Thin",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5542_crust_deep",
+                  "name": "Deep dish",
+                  "price_delta_cents": 200
+                }
+              ]
+            },
+            {
+              "id": "itm_5542_extras",
+              "name": "Extras",
+              "min": 0,
+              "max": 3,
+              "choices": [
+                {
+                  "id": "itm_5542_extra_basil",
+                  "name": "Extra basil",
+                  "price_delta_cents": 150
+                },
+                {
+                  "id": "itm_5542_extra_mozzarella",
+                  "name": "Extra mozzarella",
+                  "price_delta_cents": 250
+                },
+                {
+                  "id": "itm_5542_extra_chili",
+                  "name": "Chili oil",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "itm_5543",
+          "name": "Garlic Knots (6 pc)",
+          "description": "Six knots with a dip.",
+          "category": "Sides",
+          "price_cents": 550,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5543_dip",
+              "name": "Dip",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5543_dip_garlic",
+                  "name": "Garlic butter",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5543_dip_marinara",
+                  "name": "Marinara",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5543_dip_ranch",
+                  "name": "Ranch",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "itm_5544",
+          "name": "Sparkling Water",
+          "description": "500 ml bottle.",
+          "category": "Drinks",
+          "price_cents": 225,
+          "in_stock": true
+        }
+      ]
+    },
+    {
+      "id": "rst_571",
+      "name": "Sakura Sushi",
+      "cuisine": "Japanese",
+      "rating": 4.7,
+      "review_count": 954,
+      "delivery_fee_cents": 399,
+      "eta_minutes": 40,
+      "is_open": true,
+      "address": "5 Harbor Lane",
+      "menu": [
+        {
+          "id": "itm_5561",
+          "name": "Salmon Nigiri (2 pc)",
+          "description": "Fresh salmon over rice.",
+          "category": "Nigiri",
+          "price_cents": 600,
+          "in_stock": true
+        },
+        {
+          "id": "itm_5562",
+          "name": "California Roll",
+          "description": "Crab, avocado, cucumber.",
+          "category": "Rolls",
+          "price_cents": 850,
+          "in_stock": true
+        },
+        {
+          "id": "itm_5563",
+          "name": "Miso Soup",
+          "description": "Tofu, wakame, scallion.",
+          "category": "Sides",
+          "price_cents": 350,
+          "in_stock": true
+        }
+      ]
+    },
+    {
+      "id": "rst_620",
+      "name": "Tony's Pizza",
+      "cuisine": "Pizza",
+      "rating": 4.8,
+      "review_count": 2317,
+      "delivery_fee_cents": 299,
+      "eta_minutes": 35,
+      "is_open": true,
+      "address": "88 Mulberry Street",
+      "menu": [
+        {
+          "id": "itm_5501",
+          "name": "Margherita Pizza",
+          "description": "San Marzano tomato, fresh mozzarella, basil.",
+          "category": "Pizza",
+          "price_cents": 1400,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5501_size",
+              "name": "Size",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5501_size_s",
+                  "name": "Small",
+                  "price_delta_cents": -200
+                },
+                {
+                  "id": "itm_5501_size_m",
+                  "name": "Medium",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5501_size_l",
+                  "name": "Large",
+                  "price_delta_cents": 400
+                }
+              ]
+            },
+            {
+              "id": "itm_5501_crust",
+              "name": "Crust",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5501_crust_regular",
+                  "name": "Regular",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5501_crust_thin",
+                  "name": "Thin",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5501_crust_deep",
+                  "name": "Deep dish",
+                  "price_delta_cents": 200
+                }
+              ]
+            },
+            {
+              "id": "itm_5501_extras",
+              "name": "Extras",
+              "min": 0,
+              "max": 3,
+              "choices": [
+                {
+                  "id": "itm_5501_extra_basil",
+                  "name": "Extra basil",
+                  "price_delta_cents": 150
+                },
+                {
+                  "id": "itm_5501_extra_mozzarella",
+                  "name": "Extra mozzarella",
+                  "price_delta_cents": 250
+                },
+                {
+                  "id": "itm_5501_extra_chili",
+                  "name": "Chili oil",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ],
+          "similar_item_ids": [
+            "itm_5502",
+            "itm_5541"
+          ]
+        },
+        {
+          "id": "itm_5502",
+          "name": "Margherita Pizza (Gluten-Free)",
+          "description": "The Margherita on a gluten-free crust.",
+          "category": "Pizza",
+          "price_cents": 1700,
+          "in_stock": false,
+          "option_groups": [
+            {
+              "id": "itm_5502_size",
+              "name": "Size",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5502_size_s",
+                  "name": "Small",
+                  "price_delta_cents": -200
+                },
+                {
+                  "id": "itm_5502_size_m",
+                  "name": "Medium",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5502_size_l",
+                  "name": "Large",
+                  "price_delta_cents": 400
+                }
+              ]
+            },
+            {
+              "id": "itm_5502_crust",
+              "name": "Crust",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5502_crust_regular",
+                  "name": "Regular",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5502_crust_thin",
+                  "name": "Thin",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5502_crust_deep",
+                  "name": "Deep dish",
+                  "price_delta_cents": 200
+                }
+              ]
+            },
+            {
+              "id": "itm_5502_extras",
+              "name": "Extras",
+              "min": 0,
+              "max": 3,
+              "choices": [
+                {
+                  "id": "itm_5502_extra_basil",
+                  "name": "Extra basil",
+                  "price_delta_cents": 150
+                },
+                {
+                  "id": "itm_5502_extra_mozzarella",
+                  "name": "Extra mozzarella",
+                  "price_delta_cents": 250
+                },
+                {
+                  "id": "itm_5502_extra_chili",
+                  "name": "Chili oil",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ],
+          "similar_item_ids": [
+            "itm_5501"
+          ]
+        },
+        {
+          "id": "itm_5503",
+          "name": "Pepperoni Pizza",
+          "description": "Tomato, mozzarella, cup-and-char pepperoni.",
+          "category": "Pizza",
+          "price_cents": 1600,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5503_size",
+              "name": "Size",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5503_size_s",
+                  "name": "Small",
+                  "price_delta_cents": -200
+                },
+                {
+                  "id": "itm_5503_size_m",
+                  "name": "Medium",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5503_size_l",
+                  "name": "Large",
+                  "price_delta_cents": 400
+                }
+              ]
+            },
+            {
+              "id": "itm_5503_crust",
+              "name": "Crust",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5503_crust_regular",
+                  "name": "Regular",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5503_crust_thin",
+                  "name": "Thin",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5503_crust_deep",
+                  "name": "Deep dish",
+                  "price_delta_cents": 200
+                }
+              ]
+            },
+            {
+              "id": "itm_5503_extras",
+              "name": "Extras",
+              "min": 0,
+              "max": 3,
+              "choices": [
+                {
+                  "id": "itm_5503_extra_basil",
+                  "name": "Extra basil",
+                  "price_delta_cents": 150
+                },
+                {
+                  "id": "itm_5503_extra_mozzarella",
+                  "name": "Extra mozzarella",
+                  "price_delta_cents": 250
+                },
+                {
+                  "id": "itm_5503_extra_chili",
+                  "name": "Chili oil",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "itm_5510",
+          "name": "Garlic Knots (6 pc)",
+          "description": "Six knots brushed with garlic butter, with a dip.",
+          "category": "Sides",
+          "price_cents": 650,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5510_dip",
+              "name": "Dip",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5510_dip_garlic",
+                  "name": "Garlic butter",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5510_dip_marinara",
+                  "name": "Marinara",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5510_dip_ranch",
+                  "name": "Ranch",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "itm_5511",
+          "name": "Garlic Knots (12 pc)",
+          "description": "Twelve knots brushed with garlic butter, with a dip.",
+          "category": "Sides",
+          "price_cents": 1100,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5511_dip",
+              "name": "Dip",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5511_dip_garlic",
+                  "name": "Garlic butter",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5511_dip_marinara",
+                  "name": "Marinara",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5511_dip_ranch",
+                  "name": "Ranch",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "itm_5520",
+          "name": "Caesar Salad",
+          "description": "Romaine, parmesan, croutons, Caesar dressing.",
+          "category": "Salads",
+          "price_cents": 850,
+          "in_stock": true
+        },
+        {
+          "id": "itm_5530",
+          "name": "Sparkling Water",
+          "description": "500 ml bottle.",
+          "category": "Drinks",
+          "price_cents": 250,
+          "in_stock": true
+        },
+        {
+          "id": "itm_5531",
+          "name": "Cola",
+          "description": "330 ml can.",
+          "category": "Drinks",
+          "price_cents": 250,
+          "in_stock": true
+        },
+        {
+          "id": "itm_5535",
+          "name": "Tiramisu",
+          "description": "Espresso-soaked ladyfingers, mascarpone.",
+          "category": "Desserts",
+          "price_cents": 700,
+          "in_stock": true
+        }
+      ]
+    },
+    {
+      "id": "rst_627",
+      "name": "Tony's Pizza Express",
+      "cuisine": "Pizza",
+      "rating": 4.6,
+      "review_count": 389,
+      "delivery_fee_cents": 99,
+      "eta_minutes": 15,
+      "is_open": false,
+      "address": "12 Station Plaza",
+      "menu": [
+        {
+          "id": "itm_5551",
+          "name": "Margherita Pizza",
+          "description": "By the slice or whole.",
+          "category": "Pizza",
+          "price_cents": 1300,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5551_size",
+              "name": "Size",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5551_size_s",
+                  "name": "Small",
+                  "price_delta_cents": -200
+                },
+                {
+                  "id": "itm_5551_size_m",
+                  "name": "Medium",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5551_size_l",
+                  "name": "Large",
+                  "price_delta_cents": 400
+                }
+              ]
+            },
+            {
+              "id": "itm_5551_crust",
+              "name": "Crust",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5551_crust_regular",
+                  "name": "Regular",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5551_crust_thin",
+                  "name": "Thin",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5551_crust_deep",
+                  "name": "Deep dish",
+                  "price_delta_cents": 200
+                }
+              ]
+            },
+            {
+              "id": "itm_5551_extras",
+              "name": "Extras",
+              "min": 0,
+              "max": 3,
+              "choices": [
+                {
+                  "id": "itm_5551_extra_basil",
+                  "name": "Extra basil",
+                  "price_delta_cents": 150
+                },
+                {
+                  "id": "itm_5551_extra_mozzarella",
+                  "name": "Extra mozzarella",
+                  "price_delta_cents": 250
+                },
+                {
+                  "id": "itm_5551_extra_chili",
+                  "name": "Chili oil",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "itm_5552",
+          "name": "Garlic Knots (6 pc)",
+          "description": "Six knots with a dip.",
+          "category": "Sides",
+          "price_cents": 600,
+          "in_stock": true,
+          "option_groups": [
+            {
+              "id": "itm_5552_dip",
+              "name": "Dip",
+              "min": 1,
+              "max": 1,
+              "choices": [
+                {
+                  "id": "itm_5552_dip_garlic",
+                  "name": "Garlic butter",
+                  "price_delta_cents": 0,
+                  "default": true
+                },
+                {
+                  "id": "itm_5552_dip_marinara",
+                  "name": "Marinara",
+                  "price_delta_cents": 0
+                },
+                {
+                  "id": "itm_5552_dip_ranch",
+                  "name": "Ranch",
+                  "price_delta_cents": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "itm_5553",
+          "name": "Sparkling Water",
+          "description": "500 ml bottle.",
+          "category": "Drinks",
+          "price_cents": 250,
+          "in_stock": true
+        }
+      ]
+    },
+    {
+      "id": "rst_584",
+      "name": "Green Bowl",
+      "cuisine": "Salads",
+      "rating": 4.5,
+      "review_count": 611,
+      "delivery_fee_cents": 249,
+      "eta_minutes": 20,
+      "is_open": true,
+      "address": "310 Park Row",
+      "menu": [
+        {
+          "id": "itm_5571",
+          "name": "Harvest Bowl",
+          "description": "Kale, roasted squash, farro, goat cheese.",
+          "category": "Bowls",
+          "price_cents": 1250,
+          "in_stock": true
+        },
+        {
+          "id": "itm_5572",
+          "name": "Caesar Salad",
+          "description": "Romaine, parmesan, croutons.",
+          "category": "Salads",
+          "price_cents": 950,
+          "in_stock": true
+        },
+        {
+          "id": "itm_5573",
+          "name": "Sparkling Water",
+          "description": "500 ml bottle.",
+          "category": "Drinks",
+          "price_cents": 275,
+          "in_stock": true
+        }
+      ]
+    }
+  ],
+  "addresses": [
+    {
+      "id": "adr_56",
+      "label": "Work",
+      "line1": "500 Market Street, Suite 1200",
+      "city": "Springfield",
+      "is_default": true
+    },
+    {
+      "id": "adr_57",
+      "label": "Home",
+      "line1": "1428 Elm Street, Apt 3B",
+      "city": "Springfield",
+      "is_default": false
+    }
+  ],
+  "payment_methods": [
+    {
+      "id": "pm_64",
+      "brand": "Visa",
+      "last4": "4242",
+      "label": "Visa ending in 4242",
+      "is_default": true
+    }
+  ],
+  "cart": [
+    {
+      "item_id": "itm_5520",
+      "quantity": 1
+    }
+  ]
+}

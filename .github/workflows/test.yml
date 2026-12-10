@@ -16,3 +16,22 @@ jobs:
       - run: python -m unittest discover -v tests
       - run: bash -n run.sh && bash -n run-pass.sh
       - run: shellcheck -S warning run.sh run-pass.sh
+      - run: shellcheck regression/dashfood/*.sh
+  # Every regression task must score 1 with its reference solution (Harbor's oracle agent)
+  # and 0 when nothing is done (nop). No model and no key: Harbor builds and runs the tasks on Docker.
+  regression-preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install uv && uv tool install "harbor==0.22.0"
+      - name: Oracle scores 1 on every task
+        run: |
+          harbor run --path regression/tasks --agent oracle -y --jobs-dir jobs/regression/oracle
+          python regression/score_regression.py --expect 1 jobs/regression/oracle
+      - name: Nop scores 0 on every task
+        run: |
+          harbor run --path regression/tasks --agent nop -y --jobs-dir jobs/regression/nop
+          python regression/score_regression.py --expect 0 jobs/regression/nop

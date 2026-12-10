@@ -131,6 +131,13 @@ Only `run.sh`'s variables (the table above) are passed in, to a mode-600 file
 in the sandbox. The orchestrator sandbox counts against e2b's concurrent
 sandbox limit along with the trials.
 
+## Regression suite
+
+[`regression/`](regression/) is a separate, smaller suite that asks whether Reason
+still does an everyday product task exactly as asked: Harbor tasks against a mock
+app, graded on the state the app is left in, and scored with pass@k and pass^k.
+It is not part of the Index. See its [README](regression/README.md).
+
 ## Scoring
 
 Results land in `jobs/<run>/<benchmark>/<part>/<job>/`. Both scripts score

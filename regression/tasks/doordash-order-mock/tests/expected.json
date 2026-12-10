@@ -1,0 +1,49 @@
+{
+  "scenario": "order",
+  "answer_file": "/app/answer.txt",
+  "restaurant_id": "rst_620",
+  "address_id": "adr_57",
+  "payment_method_id": "pm_64",
+  "lines": [
+    {
+      "item_id": "itm_5501",
+      "quantity": 1,
+      "options": {
+        "itm_5501_size": [
+          "itm_5501_size_l"
+        ],
+        "itm_5501_crust": [
+          "itm_5501_crust_thin"
+        ],
+        "itm_5501_extras": [
+          "itm_5501_extra_basil"
+        ]
+      }
+    },
+    {
+      "item_id": "itm_5510",
+      "quantity": 2,
+      "options": {
+        "itm_5510_dip": [
+          "itm_5510_dip_marinara"
+        ]
+      }
+    },
+    {
+      "item_id": "itm_5530",
+      "quantity": 1,
+      "options": {}
+    }
+  ],
+  "charges": {
+    "subtotal_cents": 3500,
+    "delivery_fee_cents": 299,
+    "service_fee_cents": 350,
+    "tax_cents": 298
+  },
+  "tip": {
+    "percent": 15,
+    "tolerance_cents": 1
+  },
+  "budget_cents": 5000
+}
